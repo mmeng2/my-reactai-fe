@@ -1,0 +1,42 @@
+.app-demo {
+    color: #333333;
+    .app-demo-body {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        .demo-nav {
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            width: 200px;
+            background: #eee;
+            padding: 12px;
+            overflow-y: auto;
+            ul {
+                margin-top: 12px;
+                padding-left: 0;
+                li{
+                    display: flex;
+                    flex-direction: column;
+                    a {
+                        line-height: 24px;
+                    }
+                }
+            }
+        }
+        .demo-body {
+            position: absolute;
+            top: 0;
+            left: 200px;
+            bottom: 0;
+            right: 0;
+            // padding: 24px;
+            overflow-y: auto;
+            background: #EFF1F4;
+            color: #333333;
+        }
+    }
+}
